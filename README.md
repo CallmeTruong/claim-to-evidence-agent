@@ -19,6 +19,10 @@ The agent:
 +-- Claim_to_Evidence_Agent.ipynb
 +-- requirements.txt
 +-- .env.example
++-- images/
+    +-- workflow.png
+    +-- claims_dashboard.png
+    +-- chat_ui.png
 +-- src/
     +-- chat_ui.py
     +-- config.py
@@ -50,6 +54,20 @@ Should a small edtech startup build an AI English speaking tutor for Vietnamese 
 ```
 
 The main output is a Markdown decision memo with claims, evidence, confidence, and uncertainty.
+
+## Documentation Preview
+
+### LangGraph Workflow
+
+![LangGraph workflow](images/workflow.png)
+
+### Claims and Evidence Review
+
+![Claims dashboard](images/claims_dashboard.png)
+
+### Notebook Chat UI
+
+![Chat UI](images/chat_ui.png)
 
 ## Setup
 
