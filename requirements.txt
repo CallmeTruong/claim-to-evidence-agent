@@ -1,0 +1,9 @@
+langgraph
+langchain-openai
+tavily-python
+pandas
+ipywidgets
+python-dotenv
+nbformat
+nbclient
+pydantic
